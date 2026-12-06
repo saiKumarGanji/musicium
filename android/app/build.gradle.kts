@@ -1,3 +1,5 @@
+import java.util.Properties
+
 plugins {
     id("com.android.application")
     id("org.jetbrains.kotlin.android")
@@ -21,9 +23,9 @@ android {
     // Upload keystore credentials are never committed: they come from
     // android/local.properties (gitignored) or same-named env vars.
     // See the repo README ("Release signing").
-    val localProps = java.util.Properties().apply {
+    val localProps = Properties().apply {
         val f = rootProject.file("local.properties")
-        if (f.exists()) f.inputStream().use(::load)
+        if (f.exists()) f.inputStream().use { load(it) }
     }
     fun signingProp(name: String): String =
         localProps.getProperty(name) ?: System.getenv(name)
