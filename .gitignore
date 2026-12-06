@@ -1,0 +1,20 @@
+# Gradle / Android (applies under android/)
+.gradle/
+build/
+app/build/
+local.properties
+*.iml
+.idea/
+# Signing keystores are never committed — see README "Release signing"
+*.jks
+*.keystore
+# Regenerated image outputs (masters live in android/assets/)
+generated_images/
+# Cloudflare / Wrangler local cache
+.wrangler/
+# macOS
+.DS_Store
+.AppleDouble
+._*
+# Node (site has no build step yet; kept for the day one lands)
+node_modules/

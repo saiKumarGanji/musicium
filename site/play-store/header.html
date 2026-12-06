@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Musicium header</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Epilogue:wght@400;600;900&display=swap" rel="stylesheet">
+<style>
+  @page { margin: 0 }
+  * { margin: 0; padding: 0; box-sizing: border-box }
+  html, body { width: 4096px; height: 2304px; overflow: hidden }
+  body {
+    background:
+      radial-gradient(120% 90% at 82% 18%, #17452f 0%, rgba(23,69,47,0) 62%),
+      radial-gradient(90% 70% at 8% 96%, #143c29 0%, rgba(20,60,41,0) 58%),
+      #0b2e1f;
+    font-family: "Epilogue", ui-sans-serif, system-ui, sans-serif;
+    color: #faf7f0;
+    position: relative;
+  }
+  .grain {
+    position: absolute; inset: 0;
+    background-image: radial-gradient(rgba(250,247,240,.05) 1px, transparent 1px);
+    background-size: 6px 6px;
+    opacity: .35;
+  }
+  .frame {
+    position: absolute; inset: 120px;
+    border: 2px solid rgba(250,247,240,.10);
+    border-radius: 28px;
+  }
+  .stage {
+    position: absolute; inset: 0;
+    padding: 300px 300px 280px;
+    display: flex; align-items: center; gap: 200px;
+  }
+  .copy { flex: 1 1 auto; min-width: 0 }
+  .eyebrow {
+    display: flex; align-items: center; gap: 26px;
+    font-size: 44px; font-weight: 600; letter-spacing: .34em;
+    text-transform: uppercase; color: #e8b36a;
+  }
+  .eyebrow span.dot {
+    width: 22px; height: 22px; border-radius: 50%;
+    background: #8fd0ab; display: block;
+  }
+  h1 {
+    font-size: 430px; font-weight: 900; line-height: .84;
+    letter-spacing: -.05em; margin-top: 66px;
+  }
+  .tagline {
+    font-size: 112px; font-weight: 400; line-height: 1.22;
+    letter-spacing: -.015em; color: #8fd0ab;
+    margin-top: 62px; max-width: none;
+  }
+  .rule {
+    width: 260px; height: 4px; background: #e8b36a;
+    margin-top: 92px; border-radius: 4px; opacity: .9;
+  }
+  .url {
+    font-size: 46px; font-weight: 600; letter-spacing: .18em;
+    text-transform: uppercase; color: rgba(250,247,240,.62);
+    margin-top: 54px;
+  }
+  .mark {
+    flex: 0 0 1180px; height: 1180px;
+    border-radius: 168px;
+    overflow: hidden;
+    box-shadow: 0 60px 160px rgba(0,0,0,.42), 0 0 0 2px rgba(250,247,240,.14);
+    position: relative;
+  }
+  .mark img { width: 100%; height: 100%; object-fit: cover; display: block }
+</style>
+</head>
+<body>
+  <div class="grain"></div>
+  <div class="frame"></div>
+  <div class="stage">
+    <div class="copy">
+      <div class="eyebrow"><span class="dot"></span>Offline audio player</div>
+      <h1>Musicium</h1>
+      <p class="tagline">Your music and recordings,<br>finally sorted.</p>
+      <div class="rule"></div>
+      <div class="url">musicium.readback.in</div>
+    </div>
+    <div class="mark"><img src="../assets/icon.png" alt=""></div>
+  </div>
+</body>
+</html>

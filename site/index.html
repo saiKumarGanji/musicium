@@ -1,0 +1,251 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Musicium: an offline player for the music already on your phone</title>
+<meta name="description" content="Musicium is an Android music player for the files you already own: songs, voice notes and ringtones, each in its own tab. No ads, no account, no internet permission.">
+<meta name="theme-color" content="#0B2E1F">
+<meta property="og:title" content="Musicium, an offline music player for Android">
+<meta property="og:description" content="Your own audio files, sorted into songs, recordings and tones. No ads, no account, no internet permission.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://musicium.readback.in/">
+<meta property="og:site_name" content="Musicium">
+<meta property="og:image" content="https://musicium.readback.in/assets/og-card.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Musicium: your music and recordings, finally sorted.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Musicium, an offline music player for Android">
+<meta name="twitter:description" content="Your own audio files, sorted into songs, recordings and tones. No ads, no account, no internet permission.">
+<meta name="twitter:image" content="https://musicium.readback.in/assets/og-card.jpg">
+<link rel="icon" href="/assets/icon.png">
+<link rel="apple-touch-icon" href="/assets/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Epilogue:wght@400;500;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<a class="skip" href="#library">Skip to the library</a>
+
+<header class="topbar">
+  <a class="wordmark" href="#top">
+    <svg viewBox="0 0 24 24" aria-hidden="true" width="18" height="18"><path d="M6 3.5 20 12 6 20.5Z" fill="currentColor"/></svg>
+    <span>Musicium</span>
+  </a>
+  <nav class="topnav" aria-label="Main">
+    <a href="#library">What it does</a>
+    <a href="#order">How files are sorted</a>
+    <a href="#contact">Support</a>
+  </nav>
+</header>
+
+<section class="chapter hero" id="top">
+
+  <div class="hero-body">
+    <h1 class="hero-title">
+      <span class="mask"><span class="line line-1">Musicium,</span></span>
+      <span class="mask"><span class="line line-2">offline.</span></span>
+    </h1>
+    <p class="hero-line">
+      An Android player for the audio already on your phone: songs, voice notes and
+      ringtones, each in its own tab. No ads, no account, no internet permission.
+    </p>
+  </div>
+
+  <p class="hero-actions">
+    <a class="button" href="mailto:hello@readback.in?subject=Musicium%20build%20request&amp;body=Hi%20Musicium%2C%0A%0AI%27d%20like%20the%20Android%20build.%0A%0APhone%3A%20%0AAndroid%20version%3A%20">Request the build</a>
+    <a class="quiet-link" href="#library">See what it does</a>
+  </p>
+</section>
+
+<main>
+  <section class="chapter features" id="library" aria-labelledby="library-title">
+    <h2 class="features-title rise" id="library-title">No catalogue.<br>Just your files.</h2>
+
+    <ol class="feature-rows">
+      <li class="feature-row rise">
+        <div class="feature-copy">
+          <h3>Sorted into three lists</h3>
+          <p>Name a file “Voice 004” and it lands in Recordings. Drop a thirty-second track into
+          Music and it stays a song. The rules run on the file itself, so nothing has to be tagged
+          by hand. Anything the app gets wrong can be moved in one tap.</p>
+        </div>
+        <div class="fragment fragment-tabs" data-ui aria-label="The library tabs, as they appear in the app">
+          <div class="ui-tabs">
+            <span class="ui-tab ui-tab-on">Songs</span>
+            <span class="ui-tab">Recordings</span>
+            <span class="ui-tab">Playlists</span>
+          </div>
+          <div class="ui-chips">
+            <span class="ui-chip ui-chip-on">A–Z</span>
+            <span class="ui-chip">New · 4</span>
+            <span class="ui-chip">Favourites</span>
+          </div>
+          <ul class="ui-rows">
+            <li><span class="ui-art">M</span><span class="ui-text"><b>Munbe Vaa</b><small>Nenjil · 5:12</small></span></li>
+            <li><span class="ui-art">O</span><span class="ui-text"><b>Over the Horizon</b><small>Samsung · 3:48</small></span></li>
+            <li><span class="ui-art">K</span><span class="ui-text"><b>Kanave Kanave</b><small>David · 4:31</small></span></li>
+          </ul>
+        </div>
+      </li>
+
+      <li class="feature-row rise">
+        <div class="feature-copy">
+          <h3>Playlists and a queue that behave</h3>
+          <p>Adding a track tells you which playlists already have it, so nothing is added twice.
+          “Add to queue” appends without interrupting what is playing; tapping a row replaces the
+          queue, the way a tap should.</p>
+        </div>
+        <figure class="feature-photo">
+          <img src="/assets/close-up-of-the-headphones-on-the.jpg"
+               alt="Headphones resting in front of a turntable, a woman listening behind them"
+               width="1920" height="2876" loading="lazy" decoding="async">
+        </figure>
+      </li>
+
+      <li class="feature-row rise">
+        <div class="feature-copy">
+          <h3>Every control inside your thumb</h3>
+          <p>The mini-player carries previous, play and next, and a seek bar you can actually
+          drag. Swipe it up for the full player: artwork, elapsed and remaining time, and repeat
+          that cycles off, all, one.</p>
+        </div>
+        <div class="fragment fragment-player" data-ui aria-label="The mini-player, as it appears in the app">
+          <div class="ui-progress"><span style="width:38%"></span></div>
+          <div class="ui-player-row">
+            <span class="ui-art">M</span>
+            <span class="ui-text"><b>Munbe Vaa</b><small>Nenjil</small></span>
+            <span class="ui-transport" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M8 5v14L2 12Z" fill="currentColor" opacity=".45"/></svg>
+              <svg viewBox="0 0 24 24" class="ui-play"><path d="M9 5.5v13L20 12Z" fill="currentColor"/></svg>
+              <svg viewBox="0 0 24 24"><path d="M16 5v14l6-7Z" fill="currentColor" opacity=".45"/></svg>
+            </span>
+          </div>
+        </div>
+      </li>
+
+      <li class="feature-row feature-row-last rise">
+        <div class="feature-copy">
+          <h3>No network permission at all</h3>
+          <p>The app cannot phone home, because it never asks Android for the internet. Nothing is
+          collected, nothing is uploaded, and it plays in aeroplane mode on the first launch.</p>
+        </div>
+        <div class="fragment fragment-manifest">
+          <pre><code>uses-permission:
+  READ_MEDIA_AUDIO
+  READ_EXTERNAL_STORAGE
+  FOREGROUND_SERVICE
+  POST_NOTIFICATIONS
+
+no INTERNET</code></pre>
+        </div>
+      </li>
+    </ol>
+  </section>
+
+  <section class="chapter split" id="order" aria-labelledby="order-title">
+    <div class="split-pane split-in">
+      <h2 class="split-title split-title-in rise" id="order-title"><span class="sr-only">Files in, in order.</span><span aria-hidden="true">Files in,</span></h2>
+      <form class="classifier rise" id="classifier" novalidate>
+        <label for="filename">Type a file name from your phone</label>
+        <input id="filename" name="filename" type="text" autocomplete="off" spellcheck="false"
+               value="Voice 004.m4a" aria-describedby="filename-note">
+        <p class="classifier-note" id="filename-note">A name-only preview of the rules the app runs
+        on the device. The phone also knows which files are ringtones, notifications and alarms.</p>
+        <div class="examples">
+          <button type="button" data-name="Munbe Vaa.mp3">Munbe Vaa.mp3</button>
+          <button type="button" data-name="PTT-20261108-WA0012.opus">PTT-20261108-WA0012.opus</button>
+          <button type="button" data-name="20261108_221045.m4a">20261108_221045.m4a</button>
+          <button type="button" data-name="Ringtone_05.ogg">Ringtone_05.ogg</button>
+        </div>
+      </form>
+      <figure class="split-photo rise">
+        <img src="/assets/time-coded-vinyl-record.jpg"
+             alt="Grooves of a record photographed at an angle, light catching the walls of the cut"
+             width="1920" height="1440" loading="lazy" decoding="async">
+      </figure>
+    </div>
+
+    <div class="split-pane split-out">
+      <div class="split-stack">
+        <div class="result rise" id="result" role="status" aria-live="polite">
+          <p class="result-kind" data-kind>Recording</p>
+          <p class="result-why" data-why>Starts with “voice”, which the app reads as a voice note.</p>
+        </div>
+        <div class="fragment fragment-library rise" data-ui aria-label="The sorted library, as it appears in the app">
+          <p class="ui-sheet-title">Your library <span>14 tracks</span></p>
+          <ul class="ui-rows">
+            <li><span class="ui-art">M</span><span class="ui-text"><b>Munbe Vaa</b><small>Song · 5:12</small></span></li>
+            <li><span class="ui-art">O</span><span class="ui-text"><b>Over the Horizon</b><small>Song · 3:48</small></span></li>
+            <li><span class="ui-art">V</span><span class="ui-text"><b>Voice 004</b><small>Recording · 0:41</small></span></li>
+            <li><span class="ui-art">R</span><span class="ui-text"><b>Ringtone_05</b><small>Tone · 0:29</small></span></li>
+          </ul>
+        </div>
+      </div>
+      <p class="split-title split-title-out rise" aria-hidden="true">in order.</p>
+    </div>
+  </section>
+
+  <section class="chapter contact" id="contact" aria-labelledby="contact-title">
+    <div class="contact-copy">
+      <img class="contact-mark rise" src="/assets/icon.png" alt="Musicium app icon" width="64" height="64" loading="lazy" decoding="async">
+      <h2 class="contact-title rise" id="contact-title">Say hello,<br>or get help.</h2>
+
+      <ul class="contact-list rise">
+        <li>
+          <a class="contact-link" href="mailto:hello@readback.in?subject=Hello%20Musicium">hello@readback.in</a>
+          <p>Questions, build requests and anything that is not a bug. A person reads this inbox.</p>
+        </li>
+        <li>
+          <a class="contact-link" href="mailto:support@readback.in?subject=Musicium%20support&amp;body=What%20happened%3A%0A%0APhone%3A%20%0AAndroid%20version%3A%20%0AFile%20name%3A%20">support@readback.in</a>
+          <p>A file in the wrong tab, a playlist that will not open, a crash on launch. Include the
+          phone model, the Android version and the file name. It saves a round trip.</p>
+        </li>
+      </ul>
+
+      <p class="contact-foot rise">Both addresses are plain mail. No forms, no trackers, no queue numbers.</p>
+    </div>
+
+    <figure class="contact-photo rise">
+      <img src="/assets/vinyl-record-close-up.jpg"
+           alt="A record spinning on a turntable, the grooves smeared by motion"
+           width="1920" height="1289" loading="lazy" decoding="async">
+    </figure>
+  </section>
+</main>
+
+<footer class="chapter footer" id="footer">
+  <div class="footer-mark rise">
+    <img src="/assets/icon.png" alt="" width="56" height="56" loading="lazy" decoding="async">
+    <p>Musicium</p>
+  </div>
+
+  <div class="footer-grid">
+    <div class="footer-write">
+      <a href="mailto:hello@readback.in?subject=Hello%20Musicium">hello@readback.in</a>
+      <a href="mailto:support@readback.in?subject=Musicium%20support">support@readback.in</a>
+    </div>
+    <nav class="footer-links" aria-label="Footer">
+      <a href="#library">What it does</a>
+      <a href="#order">How files are sorted</a>
+      <a href="#contact">Support</a>
+      <a href="#top">Back to top</a>
+    </nav>
+  </div>
+
+  <p class="footer-legal">
+    Musicium for Android 8 and newer. Offline by design. It holds no internet permission.<br>
+    Photographs:
+    <a href="https://commons.wikimedia.org/wiki/File:Close-up_of_the_headphones_on_the_table_next_to_a_turntable_in_a_blurry_background.jpg">headphones beside a turntable</a>
+    by Shixart1985, CC BY 2.0, and
+    <a href="https://commons.wikimedia.org/w/index.php?curid=32710034">vinyl record close up</a>
+    by ProtoplasmaKid, CC BY-SA 3.0, via Wikimedia Commons.
+  </p>
+</footer>
+
+<script src="/main.js" defer></script>
+</body>
+</html>

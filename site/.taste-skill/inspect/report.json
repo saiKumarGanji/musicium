@@ -1,0 +1,2151 @@
+{
+ "url": "index.html",
+ "at": "2026-11-09T03:36:25.033Z",
+ "allow": [],
+ "viewports": [
+  {
+   "width": 1440,
+   "height": 900,
+   "load": "load",
+   "screens": 6,
+   "filled": [
+    0.37,
+    0.96,
+    0.97,
+    0.75,
+    0.89,
+    0.46
+   ],
+   "motion": {
+    "elements": 22,
+    "css": 5,
+    "transitions": 17,
+    "scripted": 0,
+    "videos": 0,
+    "playingVideos": 0
+   },
+   "metrics": {
+    "viewport": {
+     "w": 1440,
+     "h": 900
+    },
+    "page": {
+     "height": 5083,
+     "screens": 5.6,
+     "words": 457,
+     "img": 5,
+     "video": 0,
+     "canvas": 0,
+     "svg": 4,
+     "sections": 4,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 3,
+     "uiAbuse": false,
+     "realPictures": 3,
+     "videoCount": 0,
+     "uiPictures": 1,
+     "pictureSamples": [
+      "close-up-of-the-headphones-on-the.jpg",
+      "time-coded-vinyl-record.jpg",
+      "vinyl-record-close-up.jpg"
+     ],
+     "blendText": 0,
+     "sideScrollers": 0,
+     "brokenImages": [],
+     "emoji": [],
+     "videosNoPoster": 0
+    },
+    "hero": {
+     "text": "Musicium, offline.",
+     "words": 2,
+     "chars": 18,
+     "lines": 2,
+     "size": 216,
+     "vw": 15,
+     "font": "Epilogue",
+     "weight": 900,
+     "tracking": -0.045,
+     "leading": 0.82,
+     "upper": false,
+     "italic": false,
+     "mono": false,
+     "align": "left",
+     "position": "center",
+     "widthRatio": 0.94,
+     "top": 171,
+     "tag": "h1",
+     "kind": "heading"
+    },
+    "h1": {
+     "text": "Musicium, offline.",
+     "words": 2,
+     "lines": 2,
+     "size": 216,
+     "font": "Epilogue"
+    },
+    "headings": [
+     {
+      "text": "Musicium, offline.",
+      "words": 2,
+      "chars": 18,
+      "lines": 2,
+      "size": 216,
+      "vw": 15,
+      "font": "Epilogue",
+      "weight": 900,
+      "tracking": -0.045,
+      "leading": 0.82,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.94,
+      "top": 171,
+      "tag": "h1",
+      "kind": "heading"
+     },
+     {
+      "text": "No catalogue. Just your files.",
+      "words": 5,
+      "chars": 30,
+      "lines": 2,
+      "size": 86,
+      "vw": 6,
+      "font": "Epilogue",
+      "weight": 900,
+      "tracking": -0.04,
+      "leading": 0.92,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.66,
+      "top": 996,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Sorted into three lists",
+      "words": 4,
+      "chars": 23,
+      "lines": 1,
+      "size": 43.2,
+      "vw": 3,
+      "font": "Epilogue",
+      "weight": 900,
+      "tracking": -0.04,
+      "leading": 1.02,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.37,
+      "top": 1235,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "Playlists and a queue that behave",
+      "words": 6,
+      "chars": 33,
+      "lines": 2,
+      "size": 43.2,
+      "vw": 3,
+      "font": "Epilogue",
+      "weight": 900,
+      "tracking": -0.04,
+      "leading": 1.02,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.37,
+      "top": 1589,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "Every control inside your thumb",
+      "words": 5,
+      "chars": 31,
+      "lines": 2,
+      "size": 43.2,
+      "vw": 3,
+      "font": "Epilogue",
+      "weight": 900,
+      "tracking": -0.04,
+      "leading": 1.02,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.37,
+      "top": 2045,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "No network permission at all",
+      "words": 5,
+      "chars": 28,
+      "lines": 2,
+      "size": 43.2,
+      "vw": 3,
+      "font": "Epilogue",
+      "weight": 900,
+      "tracking": -0.04,
+      "leading": 1.02,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.37,
+      "top": 2373,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "Recording",
+      "words": 1,
+      "chars": 9,
+      "lines": 1,
+      "size": 86,
+      "vw": 6,
+      "font": "Epilogue",
+      "weight": 900,
+      "tracking": -0.045,
+      "leading": 0.9,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.2,
+      "top": 2789,
+      "tag": "p",
+      "kind": "statement"
+     },
+     {
+      "text": "Files in, in order. Files in,",
+      "words": 6,
+      "chars": 29,
+      "lines": 1,
+      "size": 86,
+      "vw": 6,
+      "font": "Epilogue",
+      "weight": 900,
+      "tracking": -0.04,
+      "leading": 0.95,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.42,
+      "top": 3391,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "in order.",
+      "words": 2,
+      "chars": 9,
+      "lines": 1,
+      "size": 86,
+      "vw": 6,
+      "font": "Epilogue",
+      "weight": 400,
+      "tracking": -0.04,
+      "leading": 0.95,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "right",
+      "widthRatio": 0.42,
+      "top": 3391,
+      "tag": "p",
+      "kind": "statement"
+     },
+     {
+      "text": "Say hello, or get help.",
+      "words": 5,
+      "chars": 23,
+      "lines": 2,
+      "size": 86,
+      "vw": 6,
+      "font": "Epilogue",
+      "weight": 900,
+      "tracking": -0.04,
+      "leading": 0.9,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.51,
+      "top": 3743,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "hello@readback.in",
+      "words": 1,
+      "chars": 17,
+      "lines": 1,
+      "size": 43.2,
+      "vw": 3,
+      "font": "Epilogue",
+      "weight": 500,
+      "tracking": -0.03,
+      "leading": 1.05,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.26,
+      "top": 3933,
+      "tag": "a",
+      "kind": "statement"
+     },
+     {
+      "text": "support@readback.in",
+      "words": 1,
+      "chars": 19,
+      "lines": 1,
+      "size": 43.2,
+      "vw": 3,
+      "font": "Epilogue",
+      "weight": 500,
+      "tracking": -0.03,
+      "leading": 1.05,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.31,
+      "top": 4078,
+      "tag": "a",
+      "kind": "statement"
+     },
+     {
+      "text": "Musicium",
+      "words": 1,
+      "chars": 8,
+      "lines": 1,
+      "size": 216,
+      "vw": 15,
+      "font": "Epilogue",
+      "weight": 900,
+      "tracking": -0.055,
+      "leading": 0.78,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.69,
+      "top": 4529,
+      "tag": "p",
+      "kind": "statement"
+     }
+    ],
+    "headingSummary": {
+     "count": 13,
+     "maxLines": 2,
+     "over2Lines": 0,
+     "statements": 5,
+     "centered": 0,
+     "medianWords": 5,
+     "mixedFontHeadings": 0
+    },
+    "type": {
+     "families": [
+      {
+       "family": "Epilogue",
+       "share": 0.96,
+       "mono": false
+      },
+      {
+       "family": "monospace",
+       "share": 0.04,
+       "mono": false
+      }
+     ],
+     "familyCount": 2,
+     "sizes": [
+      13,
+      14,
+      19,
+      26,
+      43,
+      86,
+      216
+     ],
+     "sizeCount": 7,
+     "notLoaded": [],
+     "body": {
+      "font": "Epilogue",
+      "size": 19,
+      "leading": 1.5,
+      "weight": 400,
+      "tracking": 0,
+      "contrast": 10.9
+     },
+     "measureChars": 41,
+     "max": {
+      "size": 216,
+      "vw": 15,
+      "font": "Epilogue",
+      "text": "Musicium,"
+     },
+     "monoShare": 0.04,
+     "monoProseShare": 0,
+     "monoFamilies": [
+      "monospace"
+     ],
+     "monoSamples": [],
+     "microLabels": 0,
+     "microLabelShare": 0,
+     "microSamples": [],
+     "upperShare": 0,
+     "centerShare": 0.04,
+     "smallText": 0
+    },
+    "eyebrows": [],
+    "numbered": [],
+    "color": {
+     "bodyBg": "#0b2e1f",
+     "bodyBgHsl": {
+      "h": 154,
+      "s": 0.61,
+      "l": 0.11
+     },
+     "dark": true,
+     "sectionBgs": [
+      {
+       "color": "#faf7f0",
+       "top": 900,
+       "hsl": {
+        "h": 42,
+        "s": 0.5,
+        "l": 0.96
+       }
+      },
+      {
+       "color": "#0b2e1f",
+       "top": 2717,
+       "hsl": {
+        "h": 154,
+        "s": 0.61,
+        "l": 0.11
+       }
+      },
+      {
+       "color": "#efe6d4",
+       "top": 2717,
+       "hsl": {
+        "h": 40,
+        "s": 0.46,
+        "l": 0.88
+       }
+      }
+     ],
+     "textColors": [
+      {
+       "color": "#3b382f",
+       "share": 0.42
+      },
+      {
+       "color": "#faf7f0",
+       "share": 0.11
+      },
+      {
+       "color": "#1c1b17",
+       "share": 0.08
+      },
+      {
+       "color": "#9db4a4",
+       "share": 0.07
+      },
+      {
+       "color": "#a9c3b3",
+       "share": 0.07
+      }
+     ],
+     "button": {
+      "bg": "#12372a",
+      "hsl": {
+       "h": 159,
+       "s": 0.51,
+       "l": 0.14
+      },
+      "fg": "#dcebe1"
+     },
+     "lowContrast": []
+    },
+    "buttons": {
+     "count": 6,
+     "inHero": 2,
+     "radius": 0,
+     "height": 41,
+     "withShadow": 0,
+     "withGradient": 0,
+     "mono": 0,
+     "upper": 0,
+     "heroLabels": [
+      "Skip to the library",
+      "Request the build"
+     ]
+    },
+    "surfaces": {
+     "shadowStatic": 0,
+     "shadowOverlay": 0,
+     "shadowSamples": [],
+     "gradients": 0,
+     "scrims": 0,
+     "gradientSamples": [],
+     "gradientText": 0,
+     "hairlines": 0,
+     "hairlineSamples": [],
+     "outlinedBoxes": 0,
+     "dashed": 0,
+     "blurred": 0,
+     "roundedBoxes": 2,
+     "boxRadius": 18,
+     "squareMedia": 3,
+     "roundedMedia": 0,
+     "mediaRadius": 0,
+     "textShadow": 0,
+     "cardRows": []
+    },
+    "heroMedia": [],
+    "nav": {
+     "links": 4,
+     "fixed": true,
+     "height": 54,
+     "floatingPill": false,
+     "blur": false
+    },
+    "fontsLoaded": [
+     "epilogue"
+    ]
+   },
+   "layout": {
+    "viewport": {
+     "w": 1440,
+     "h": 900
+    },
+    "pageH": 5083,
+    "margins": {
+     "left": 40,
+     "right": 40
+    },
+    "sections": [
+     {
+      "sel": "section#top.chapter.hero",
+      "tag": "section",
+      "top": 0,
+      "height": 900,
+      "words": 36,
+      "media": 0,
+      "middle": 48,
+      "heading": {
+       "text": "Musicium,",
+       "size": 216,
+       "tag": "h1"
+      },
+      "left": 40,
+      "right": 40,
+      "textLeft": 40,
+      "textRight": 40,
+      "fullBleed": false,
+      "footer": false,
+      "hero": true,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "h2#library-title.features-title.rise",
+      "tag": "h2",
+      "top": 996,
+      "height": 158,
+      "words": 0,
+      "media": 0,
+      "middle": 0,
+      "heading": null,
+      "left": null,
+      "right": null,
+      "textLeft": null,
+      "textRight": null,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "ol.feature-rows",
+      "tag": "ol",
+      "top": 1235,
+      "height": 1386,
+      "words": 196,
+      "media": 1,
+      "middle": 81,
+      "heading": {
+       "text": "Sorted into three lists",
+       "size": 43,
+       "tag": "h3"
+      },
+      "left": 501,
+      "right": 40,
+      "textLeft": 501,
+      "textRight": 76,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#order.chapter.split",
+      "tag": "section",
+      "top": 2717,
+      "height": 828,
+      "words": 77,
+      "media": 1,
+      "middle": 115,
+      "heading": {
+       "text": "Recording",
+       "size": 86,
+       "tag": "p"
+      },
+      "left": 58,
+      "right": 238,
+      "textLeft": 58,
+      "textRight": 238,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#contact.chapter.contact",
+      "tag": "section",
+      "top": 3545,
+      "height": 888,
+      "words": 65,
+      "media": 1,
+      "middle": 323,
+      "heading": {
+       "text": "Say hello,",
+       "size": 86,
+       "tag": "h2"
+      },
+      "left": 39,
+      "right": 40,
+      "textLeft": 40,
+      "textRight": 920,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "footer#footer.chapter.footer",
+      "tag": "footer",
+      "top": 4433,
+      "height": 650,
+      "words": 53,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Musicium",
+       "size": 216,
+       "tag": "p"
+      },
+      "left": 40,
+      "right": 339,
+      "textLeft": 40,
+      "textRight": 339,
+      "fullBleed": false,
+      "footer": true,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     }
+    ],
+    "gaps": [],
+    "h1s": [
+     {
+      "text": "Musicium, offline.",
+      "size": 216,
+      "top": 171,
+      "firstScreen": true
+     }
+    ],
+    "edgeText": [],
+    "edges": [
+     {
+      "x": 40,
+      "n": 8
+     },
+     {
+      "x": 58,
+      "n": 2
+     }
+    ],
+    "leftBlocks": 10,
+    "bodySize": 19,
+    "stage": false,
+    "explains": true,
+    "slivers": [],
+    "voidShare": 0.19,
+    "voidBox": {
+     "x": 840,
+     "y": 360,
+     "w": 600,
+     "h": 420
+    }
+   },
+   "app": null,
+   "consoleErrors": []
+  },
+  {
+   "width": 768,
+   "height": 1024,
+   "load": "load",
+   "screens": 7,
+   "filled": [
+    0.21,
+    0.95,
+    0.95,
+    0.58,
+    0.81,
+    0.96,
+    0.68
+   ],
+   "motion": {
+    "elements": 22,
+    "css": 5,
+    "transitions": 17,
+    "scripted": 0,
+    "videos": 0,
+    "playingVideos": 0
+   },
+   "metrics": {
+    "viewport": {
+     "w": 768,
+     "h": 1024
+    },
+    "page": {
+     "height": 6712,
+     "screens": 6.6,
+     "words": 453,
+     "img": 5,
+     "video": 0,
+     "canvas": 0,
+     "svg": 4,
+     "sections": 4,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 3,
+     "uiAbuse": false,
+     "realPictures": 3,
+     "videoCount": 0,
+     "uiPictures": 1,
+     "pictureSamples": [
+      "close-up-of-the-headphones-on-the.jpg",
+      "time-coded-vinyl-record.jpg",
+      "vinyl-record-close-up.jpg"
+     ],
+     "blendText": 0,
+     "sideScrollers": 0,
+     "brokenImages": [],
+     "emoji": [],
+     "videosNoPoster": 0
+    },
+    "hero": {
+     "text": "Musicium, offline.",
+     "words": 2,
+     "chars": 18,
+     "lines": 2,
+     "size": 115.2,
+     "vw": 15,
+     "font": "Epilogue",
+     "weight": 900,
+     "tracking": -0.045,
+     "leading": 0.82,
+     "upper": false,
+     "italic": false,
+     "mono": false,
+     "align": "left",
+     "position": "center",
+     "widthRatio": 0.94,
+     "top": 146,
+     "tag": "h1",
+     "kind": "heading"
+    },
+    "h1": {
+     "text": "Musicium, offline.",
+     "words": 2,
+     "lines": 2,
+     "size": 115.2,
+     "font": "Epilogue"
+    },
+    "headings": [
+     {
+      "text": "Musicium, offline.",
+      "words": 2,
+      "chars": 18,
+      "lines": 2,
+      "size": 115.2,
+      "vw": 15,
+      "font": "Epilogue",
+      "weight": 900,
+      "tracking": -0.045,
+      "leading": 0.82,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.94,
+      "top": 146,
+      "tag": "h1",
+      "kind": "heading"
+     },
+     {
+      "text": "No catalogue. Just your files.",
+      "words": 5,
+      "chars": 30,
+      "lines": 2,
+      "size": 40,
+      "vw": 5.2,
+      "font": "Epilogue",
+      "weight": 900,
+      "tracking": -0.04,
+      "leading": 0.92,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.58,
+      "top": 1080,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Sorted into three lists",
+      "words": 4,
+      "chars": 23,
+      "lines": 1,
+      "size": 28,
+      "vw": 3.6,
+      "font": "Epilogue",
+      "weight": 900,
+      "tracking": -0.04,
+      "leading": 1.02,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.45,
+      "top": 1194,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "Playlists and a queue that behave",
+      "words": 6,
+      "chars": 33,
+      "lines": 2,
+      "size": 28,
+      "vw": 3.6,
+      "font": "Epilogue",
+      "weight": 900,
+      "tracking": -0.04,
+      "leading": 1.02,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.45,
+      "top": 1785,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "Every control inside your thumb",
+      "words": 5,
+      "chars": 31,
+      "lines": 2,
+      "size": 28,
+      "vw": 3.6,
+      "font": "Epilogue",
+      "weight": 900,
+      "tracking": -0.04,
+      "leading": 1.02,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.45,
+      "top": 2876,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "No network permission at all",
+      "words": 5,
+      "chars": 28,
+      "lines": 2,
+      "size": 28,
+      "vw": 3.6,
+      "font": "Epilogue",
+      "weight": 900,
+      "tracking": -0.04,
+      "leading": 1.02,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.45,
+      "top": 3271,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "Files in, in order. Files in,",
+      "words": 6,
+      "chars": 29,
+      "lines": 1,
+      "size": 36,
+      "vw": 4.7,
+      "font": "Epilogue",
+      "weight": 900,
+      "tracking": -0.04,
+      "leading": 0.95,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.95,
+      "top": 3840,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "in order.",
+      "words": 2,
+      "chars": 9,
+      "lines": 1,
+      "size": 36,
+      "vw": 4.7,
+      "font": "Epilogue",
+      "weight": 400,
+      "tracking": -0.04,
+      "leading": 0.95,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.95,
+      "top": 4427,
+      "tag": "p",
+      "kind": "statement"
+     },
+     {
+      "text": "Recording",
+      "words": 1,
+      "chars": 9,
+      "lines": 1,
+      "size": 40,
+      "vw": 5.2,
+      "font": "Epilogue",
+      "weight": 900,
+      "tracking": -0.045,
+      "leading": 0.9,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.34,
+      "top": 4487,
+      "tag": "p",
+      "kind": "statement"
+     },
+     {
+      "text": "Say hello, or get help.",
+      "words": 5,
+      "chars": 23,
+      "lines": 2,
+      "size": 40,
+      "vw": 5.2,
+      "font": "Epilogue",
+      "weight": 900,
+      "tracking": -0.04,
+      "leading": 0.9,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.94,
+      "top": 5159,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Musicium",
+      "words": 1,
+      "chars": 8,
+      "lines": 1,
+      "size": 115.2,
+      "vw": 15,
+      "font": "Epilogue",
+      "weight": 900,
+      "tracking": -0.055,
+      "leading": 0.78,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.69,
+      "top": 6324,
+      "tag": "p",
+      "kind": "statement"
+     }
+    ],
+    "headingSummary": {
+     "count": 11,
+     "maxLines": 2,
+     "over2Lines": 0,
+     "statements": 3,
+     "centered": 0,
+     "medianWords": 5,
+     "mixedFontHeadings": 0
+    },
+    "type": {
+     "families": [
+      {
+       "family": "Epilogue",
+       "share": 0.96,
+       "mono": false
+      },
+      {
+       "family": "monospace",
+       "share": 0.04,
+       "mono": false
+      }
+     ],
+     "familyCount": 2,
+     "sizes": [
+      13,
+      18,
+      20,
+      24,
+      28,
+      36,
+      40,
+      115
+     ],
+     "sizeCount": 8,
+     "notLoaded": [],
+     "body": {
+      "font": "Epilogue",
+      "size": 17.9,
+      "leading": 1.4,
+      "weight": 400,
+      "tracking": 0,
+      "contrast": 13.8
+     },
+     "measureChars": 41,
+     "max": {
+      "size": 115.2,
+      "vw": 15,
+      "font": "Epilogue",
+      "text": "Musicium,"
+     },
+     "monoShare": 0.04,
+     "monoProseShare": 0,
+     "monoFamilies": [
+      "monospace"
+     ],
+     "monoSamples": [],
+     "microLabels": 0,
+     "microLabelShare": 0,
+     "microSamples": [],
+     "upperShare": 0,
+     "centerShare": 0.04,
+     "smallText": 0
+    },
+    "eyebrows": [],
+    "numbered": [],
+    "color": {
+     "bodyBg": "#0b2e1f",
+     "bodyBgHsl": {
+      "h": 154,
+      "s": 0.61,
+      "l": 0.11
+     },
+     "dark": true,
+     "sectionBgs": [
+      {
+       "color": "#faf7f0",
+       "top": 1024,
+       "hsl": {
+        "h": 42,
+        "s": 0.5,
+        "l": 0.96
+       }
+      },
+      {
+       "color": "#0b2e1f",
+       "top": 3796,
+       "hsl": {
+        "h": 154,
+        "s": 0.61,
+        "l": 0.11
+       }
+      },
+      {
+       "color": "#efe6d4",
+       "top": 4383,
+       "hsl": {
+        "h": 40,
+        "s": 0.46,
+        "l": 0.88
+       }
+      }
+     ],
+     "textColors": [
+      {
+       "color": "#3b382f",
+       "share": 0.43
+      },
+      {
+       "color": "#faf7f0",
+       "share": 0.1
+      },
+      {
+       "color": "#1c1b17",
+       "share": 0.08
+      },
+      {
+       "color": "#9db4a4",
+       "share": 0.07
+      },
+      {
+       "color": "#a9c3b3",
+       "share": 0.07
+      }
+     ],
+     "button": {
+      "bg": "#12372a",
+      "hsl": {
+       "h": 159,
+       "s": 0.51,
+       "l": 0.14
+      },
+      "fg": "#dcebe1"
+     },
+     "lowContrast": []
+    },
+    "buttons": {
+     "count": 6,
+     "inHero": 2,
+     "radius": 0,
+     "height": 40,
+     "withShadow": 0,
+     "withGradient": 0,
+     "mono": 0,
+     "upper": 0,
+     "heroLabels": [
+      "Skip to the library",
+      "Request the build"
+     ]
+    },
+    "surfaces": {
+     "shadowStatic": 0,
+     "shadowOverlay": 0,
+     "shadowSamples": [],
+     "gradients": 0,
+     "scrims": 0,
+     "gradientSamples": [],
+     "gradientText": 0,
+     "hairlines": 0,
+     "hairlineSamples": [],
+     "outlinedBoxes": 0,
+     "dashed": 0,
+     "blurred": 0,
+     "roundedBoxes": 2,
+     "boxRadius": 18,
+     "squareMedia": 3,
+     "roundedMedia": 0,
+     "mediaRadius": 0,
+     "textShadow": 0,
+     "cardRows": []
+    },
+    "heroMedia": [],
+    "nav": {
+     "links": 3,
+     "fixed": true,
+     "height": 52,
+     "floatingPill": false,
+     "blur": false
+    },
+    "fontsLoaded": [
+     "epilogue"
+    ]
+   },
+   "layout": {
+    "viewport": {
+     "w": 768,
+     "h": 1024
+    },
+    "pageH": 6712,
+    "margins": {
+     "left": 20,
+     "right": 22
+    },
+    "sections": [
+     {
+      "sel": "section#top.chapter.hero",
+      "tag": "section",
+      "top": 0,
+      "height": 1024,
+      "words": 36,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Musicium,",
+       "size": 115,
+       "tag": "h1"
+      },
+      "left": 22,
+      "right": 179,
+      "textLeft": 22,
+      "textRight": 179,
+      "fullBleed": false,
+      "footer": false,
+      "hero": true,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "section#library.chapter.features",
+      "tag": "section",
+      "top": 1024,
+      "height": 2716,
+      "words": 201,
+      "media": 1,
+      "middle": 0,
+      "heading": {
+       "text": "No catalogue.",
+       "size": 40,
+       "tag": "h2"
+      },
+      "left": 22,
+      "right": 22,
+      "textLeft": 22,
+      "textRight": 130,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#order.chapter.split",
+      "tag": "section",
+      "top": 3740,
+      "height": 1266,
+      "words": 77,
+      "media": 1,
+      "middle": 0,
+      "heading": {
+       "text": "Files in,",
+       "size": 36,
+       "tag": "h2"
+      },
+      "left": 20,
+      "right": 20,
+      "textLeft": 20,
+      "textRight": 96,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#contact.chapter.contact",
+      "tag": "section",
+      "top": 5006,
+      "height": 1261,
+      "words": 65,
+      "media": 1,
+      "middle": 0,
+      "heading": {
+       "text": "Say hello,",
+       "size": 40,
+       "tag": "h2"
+      },
+      "left": 21,
+      "right": 22,
+      "textLeft": 22,
+      "textRight": 342,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "footer#footer.chapter.footer",
+      "tag": "footer",
+      "top": 6268,
+      "height": 444,
+      "words": 53,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Musicium",
+       "size": 115,
+       "tag": "p"
+      },
+      "left": 22,
+      "right": 95,
+      "textLeft": 22,
+      "textRight": 95,
+      "fullBleed": false,
+      "footer": true,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     }
+    ],
+    "gaps": [
+     {
+      "top": 484,
+      "height": 480
+     }
+    ],
+    "h1s": [
+     {
+      "text": "Musicium, offline.",
+      "size": 115,
+      "top": 146,
+      "firstScreen": true
+     }
+    ],
+    "edgeText": [],
+    "edges": [
+     {
+      "x": 20,
+      "n": 8
+     }
+    ],
+    "leftBlocks": 8,
+    "bodySize": 18,
+    "stage": false,
+    "explains": false,
+    "slivers": [],
+    "voidShare": 0,
+    "voidBox": null
+   },
+   "app": null,
+   "consoleErrors": []
+  },
+  {
+   "width": 390,
+   "height": 844,
+   "load": "load",
+   "screens": 7,
+   "filled": [
+    0.22,
+    0.98,
+    0.99,
+    0.74,
+    0.88,
+    0.92,
+    0.57
+   ],
+   "motion": {
+    "elements": 22,
+    "css": 5,
+    "transitions": 17,
+    "scripted": 0,
+    "videos": 0,
+    "playingVideos": 0
+   },
+   "metrics": {
+    "viewport": {
+     "w": 390,
+     "h": 844
+    },
+    "page": {
+     "height": 5867,
+     "screens": 7,
+     "words": 453,
+     "img": 5,
+     "video": 0,
+     "canvas": 0,
+     "svg": 4,
+     "sections": 4,
+     "horizontalOverflow": 0,
+     "overflowCulprits": [],
+     "uiFragments": 3,
+     "uiAbuse": false,
+     "realPictures": 3,
+     "videoCount": 0,
+     "uiPictures": 1,
+     "pictureSamples": [
+      "close-up-of-the-headphones-on-the.jpg",
+      "time-coded-vinyl-record.jpg",
+      "vinyl-record-close-up.jpg"
+     ],
+     "blendText": 0,
+     "sideScrollers": 0,
+     "brokenImages": [],
+     "emoji": [],
+     "videosNoPoster": 0
+    },
+    "hero": {
+     "text": "Musicium, offline.",
+     "words": 2,
+     "chars": 18,
+     "lines": 2,
+     "size": 58.5,
+     "vw": 15,
+     "font": "Epilogue",
+     "weight": 900,
+     "tracking": -0.045,
+     "leading": 0.82,
+     "upper": false,
+     "italic": false,
+     "mono": false,
+     "align": "left",
+     "position": "center",
+     "widthRatio": 0.92,
+     "top": 132,
+     "tag": "h1",
+     "kind": "heading"
+    },
+    "h1": {
+     "text": "Musicium, offline.",
+     "words": 2,
+     "lines": 2,
+     "size": 58.5,
+     "font": "Epilogue"
+    },
+    "headings": [
+     {
+      "text": "Musicium, offline.",
+      "words": 2,
+      "chars": 18,
+      "lines": 2,
+      "size": 58.5,
+      "vw": 15,
+      "font": "Epilogue",
+      "weight": 900,
+      "tracking": -0.045,
+      "leading": 0.82,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.92,
+      "top": 132,
+      "tag": "h1",
+      "kind": "heading"
+     },
+     {
+      "text": "No catalogue. Just your files.",
+      "words": 5,
+      "chars": 30,
+      "lines": 2,
+      "size": 40,
+      "vw": 10.3,
+      "font": "Epilogue",
+      "weight": 900,
+      "tracking": -0.04,
+      "leading": 0.92,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.92,
+      "top": 900,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "Sorted into three lists",
+      "words": 4,
+      "chars": 23,
+      "lines": 1,
+      "size": 28,
+      "vw": 7.2,
+      "font": "Epilogue",
+      "weight": 900,
+      "tracking": -0.04,
+      "leading": 1.02,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.88,
+      "top": 1014,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "Playlists and a queue that behave",
+      "words": 6,
+      "chars": 33,
+      "lines": 2,
+      "size": 28,
+      "vw": 7.2,
+      "font": "Epilogue",
+      "weight": 900,
+      "tracking": -0.04,
+      "leading": 1.02,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.88,
+      "top": 1581,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "Every control inside your thumb",
+      "words": 5,
+      "chars": 31,
+      "lines": 2,
+      "size": 28,
+      "vw": 7.2,
+      "font": "Epilogue",
+      "weight": 900,
+      "tracking": -0.04,
+      "leading": 1.02,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.88,
+      "top": 2271,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "No network permission at all",
+      "words": 5,
+      "chars": 28,
+      "lines": 2,
+      "size": 28,
+      "vw": 7.2,
+      "font": "Epilogue",
+      "weight": 900,
+      "tracking": -0.04,
+      "leading": 1.02,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.88,
+      "top": 2643,
+      "tag": "h3",
+      "kind": "heading"
+     },
+     {
+      "text": "Files in, in order. Files in,",
+      "words": 6,
+      "chars": 29,
+      "lines": 1,
+      "size": 36,
+      "vw": 9.2,
+      "font": "Epilogue",
+      "weight": 900,
+      "tracking": -0.04,
+      "leading": 0.95,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 3205,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "in order.",
+      "words": 2,
+      "chars": 9,
+      "lines": 1,
+      "size": 36,
+      "vw": 9.2,
+      "font": "Epilogue",
+      "weight": 400,
+      "tracking": -0.04,
+      "leading": 0.95,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.9,
+      "top": 3836,
+      "tag": "p",
+      "kind": "statement"
+     },
+     {
+      "text": "Recording",
+      "words": 1,
+      "chars": 9,
+      "lines": 1,
+      "size": 40,
+      "vw": 10.3,
+      "font": "Epilogue",
+      "weight": 900,
+      "tracking": -0.045,
+      "leading": 0.9,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.64,
+      "top": 3897,
+      "tag": "p",
+      "kind": "statement"
+     },
+     {
+      "text": "Say hello, or get help.",
+      "words": 5,
+      "chars": 23,
+      "lines": 2,
+      "size": 40,
+      "vw": 10.3,
+      "font": "Epilogue",
+      "weight": 900,
+      "tracking": -0.04,
+      "leading": 0.9,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.92,
+      "top": 4553,
+      "tag": "h2",
+      "kind": "heading"
+     },
+     {
+      "text": "hello@readback.in",
+      "words": 1,
+      "chars": 17,
+      "lines": 1,
+      "size": 24,
+      "vw": 6.2,
+      "font": "Epilogue",
+      "weight": 500,
+      "tracking": -0.03,
+      "leading": 1.05,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.54,
+      "top": 4658,
+      "tag": "a",
+      "kind": "statement"
+     },
+     {
+      "text": "support@readback.in",
+      "words": 1,
+      "chars": 19,
+      "lines": 1,
+      "size": 24,
+      "vw": 6.2,
+      "font": "Epilogue",
+      "weight": 500,
+      "tracking": -0.03,
+      "leading": 1.05,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "left",
+      "widthRatio": 0.63,
+      "top": 4801,
+      "tag": "a",
+      "kind": "statement"
+     },
+     {
+      "text": "Musicium",
+      "words": 1,
+      "chars": 8,
+      "lines": 1,
+      "size": 58.5,
+      "vw": 15,
+      "font": "Epilogue",
+      "weight": 900,
+      "tracking": -0.055,
+      "leading": 0.78,
+      "upper": false,
+      "italic": false,
+      "mono": false,
+      "align": "left",
+      "position": "center",
+      "widthRatio": 0.69,
+      "top": 5442,
+      "tag": "p",
+      "kind": "statement"
+     }
+    ],
+    "headingSummary": {
+     "count": 13,
+     "maxLines": 2,
+     "over2Lines": 0,
+     "statements": 5,
+     "centered": 0,
+     "medianWords": 5,
+     "mixedFontHeadings": 0
+    },
+    "type": {
+     "families": [
+      {
+       "family": "Epilogue",
+       "share": 0.96,
+       "mono": false
+      },
+      {
+       "family": "monospace",
+       "share": 0.04,
+       "mono": false
+      }
+     ],
+     "familyCount": 2,
+     "sizes": [
+      13,
+      17,
+      20,
+      24,
+      28,
+      36,
+      40,
+      59
+     ],
+     "sizeCount": 8,
+     "notLoaded": [],
+     "body": {
+      "font": "Epilogue",
+      "size": 17,
+      "leading": 1.4,
+      "weight": 400,
+      "tracking": 0,
+      "contrast": 13.8
+     },
+     "measureChars": 41,
+     "max": {
+      "size": 58.5,
+      "vw": 15,
+      "font": "Epilogue",
+      "text": "Musicium,"
+     },
+     "monoShare": 0.04,
+     "monoProseShare": 0,
+     "monoFamilies": [
+      "monospace"
+     ],
+     "monoSamples": [],
+     "microLabels": 0,
+     "microLabelShare": 0,
+     "microSamples": [],
+     "upperShare": 0,
+     "centerShare": 0.04,
+     "smallText": 0
+    },
+    "eyebrows": [],
+    "numbered": [],
+    "color": {
+     "bodyBg": "#0b2e1f",
+     "bodyBgHsl": {
+      "h": 154,
+      "s": 0.61,
+      "l": 0.11
+     },
+     "dark": true,
+     "sectionBgs": [
+      {
+       "color": "#faf7f0",
+       "top": 844,
+       "hsl": {
+        "h": 42,
+        "s": 0.5,
+        "l": 0.96
+       }
+      },
+      {
+       "color": "#0b2e1f",
+       "top": 3161,
+       "hsl": {
+        "h": 154,
+        "s": 0.61,
+        "l": 0.11
+       }
+      },
+      {
+       "color": "#efe6d4",
+       "top": 3792,
+       "hsl": {
+        "h": 40,
+        "s": 0.46,
+        "l": 0.88
+       }
+      }
+     ],
+     "textColors": [
+      {
+       "color": "#3b382f",
+       "share": 0.43
+      },
+      {
+       "color": "#faf7f0",
+       "share": 0.1
+      },
+      {
+       "color": "#1c1b17",
+       "share": 0.08
+      },
+      {
+       "color": "#9db4a4",
+       "share": 0.07
+      },
+      {
+       "color": "#a9c3b3",
+       "share": 0.07
+      }
+     ],
+     "button": {
+      "bg": "#12372a",
+      "hsl": {
+       "h": 159,
+       "s": 0.51,
+       "l": 0.14
+      },
+      "fg": "#dcebe1"
+     },
+     "lowContrast": []
+    },
+    "buttons": {
+     "count": 6,
+     "inHero": 2,
+     "radius": 0,
+     "height": 40,
+     "withShadow": 0,
+     "withGradient": 0,
+     "mono": 0,
+     "upper": 0,
+     "heroLabels": [
+      "Skip to the library",
+      "Request the build"
+     ]
+    },
+    "surfaces": {
+     "shadowStatic": 0,
+     "shadowOverlay": 0,
+     "shadowSamples": [],
+     "gradients": 0,
+     "scrims": 0,
+     "gradientSamples": [],
+     "gradientText": 0,
+     "hairlines": 0,
+     "hairlineSamples": [],
+     "outlinedBoxes": 0,
+     "dashed": 0,
+     "blurred": 0,
+     "roundedBoxes": 2,
+     "boxRadius": 18,
+     "squareMedia": 3,
+     "roundedMedia": 0,
+     "mediaRadius": 0,
+     "textShadow": 0,
+     "cardRows": []
+    },
+    "heroMedia": [],
+    "nav": {
+     "links": 3,
+     "fixed": true,
+     "height": 51,
+     "floatingPill": false,
+     "blur": false
+    },
+    "fontsLoaded": [
+     "epilogue"
+    ]
+   },
+   "layout": {
+    "viewport": {
+     "w": 390,
+     "h": 844
+    },
+    "pageH": 5867,
+    "margins": {
+     "left": 16,
+     "right": 20
+    },
+    "sections": [
+     {
+      "sel": "section#top.chapter.hero",
+      "tag": "section",
+      "top": 0,
+      "height": 844,
+      "words": 36,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Musicium,",
+       "size": 59,
+       "tag": "h1"
+      },
+      "left": 16,
+      "right": 47,
+      "textLeft": 16,
+      "textRight": 47,
+      "fullBleed": false,
+      "footer": false,
+      "hero": true,
+      "continues": false,
+      "pinned": false
+     },
+     {
+      "sel": "section#library.chapter.features",
+      "tag": "section",
+      "top": 844,
+      "height": 2261,
+      "words": 201,
+      "media": 1,
+      "middle": 0,
+      "heading": {
+       "text": "No catalogue.",
+       "size": 40,
+       "tag": "h2"
+      },
+      "left": 16,
+      "right": 16,
+      "textLeft": 16,
+      "textRight": 27,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#order.chapter.split",
+      "tag": "section",
+      "top": 3105,
+      "height": 1302,
+      "words": 77,
+      "media": 1,
+      "middle": 0,
+      "heading": {
+       "text": "Files in,",
+       "size": 36,
+       "tag": "h2"
+      },
+      "left": 20,
+      "right": 20,
+      "textLeft": 20,
+      "textRight": 51,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "section#contact.chapter.contact",
+      "tag": "section",
+      "top": 4407,
+      "height": 974,
+      "words": 65,
+      "media": 1,
+      "middle": 0,
+      "heading": {
+       "text": "Say hello,",
+       "size": 40,
+       "tag": "h2"
+      },
+      "left": 16,
+      "right": 16,
+      "textLeft": 16,
+      "textRight": 23,
+      "fullBleed": false,
+      "footer": false,
+      "hero": false,
+      "continues": true,
+      "pinned": false
+     },
+     {
+      "sel": "footer#footer.chapter.footer",
+      "tag": "footer",
+      "top": 5381,
+      "height": 485,
+      "words": 53,
+      "media": 0,
+      "middle": 0,
+      "heading": {
+       "text": "Musicium",
+       "size": 59,
+       "tag": "p"
+      },
+      "left": 16,
+      "right": 27,
+      "textLeft": 16,
+      "textRight": 27,
+      "fullBleed": false,
+      "footer": true,
+      "hero": false,
+      "continues": false,
+      "pinned": false
+     }
+    ],
+    "gaps": [
+     {
+      "top": 360,
+      "height": 424
+     }
+    ],
+    "h1s": [
+     {
+      "text": "Musicium, offline.",
+      "size": 59,
+      "top": 132,
+      "firstScreen": true
+     }
+    ],
+    "edgeText": [],
+    "edges": [
+     {
+      "x": 16,
+      "n": 8
+     }
+    ],
+    "leftBlocks": 8,
+    "bodySize": 17,
+    "stage": false,
+    "explains": false,
+    "slivers": [],
+    "voidShare": 0,
+    "voidBox": null
+   },
+   "app": null,
+   "consoleErrors": []
+  }
+ ],
+ "findings": [
+  {
+   "level": "WARN",
+   "id": "palette-cream",
+   "width": 1440,
+   "message": "Yellow-cream background (section #faf7f0, section #efe6d4, text #faf7f0).",
+   "fix": "Use the drawn palette. If you want warmth, take a low-chroma stone or bone, not a yellow cream.",
+   "alsoAt": [
+    768,
+    390
+   ]
+  },
+  {
+   "level": "WARN",
+   "id": "no-footage",
+   "width": 1440,
+   "message": "No video anywhere on the page.",
+   "fix": "Look for one honest clip with scripts/assets.mjs --video (the place, the material, the process) and use it as a muted loop with a poster frame. Defend its absence only if no clip fits the subject."
+  },
+  {
+   "level": "WARN",
+   "id": "blank-gap",
+   "width": 768,
+   "message": "A 480px stretch at 484px holds nothing.",
+   "fix": "Check that it is a deliberate rest (once per page at most); otherwise close it to the normal section gap.",
+   "alsoAt": [
+    390
+   ]
+  },
+  {
+   "level": "WARN",
+   "id": "name-only-title",
+   "width": 768,
+   "message": "The h1 is a bare name (\"Musicium, offline.\") and nothing else on the first screen says what this is.",
+   "fix": "Keep the name if it leads, and give the line under it (18px or more) the plain words: what it is, for whom, where or when. In the study of 97 Sites of the Day, first screens that named nothing lost usability and content points.",
+   "alsoAt": [
+    390
+   ]
+  }
+ ],
+ "images": [
+  {
+   "viewport": "desktop",
+   "width": 1440,
+   "fold": "/Users/admin/Documents/musify/.taste-skill/inspect/desktop-fold.jpg",
+   "pages": [
+    "/Users/admin/Documents/musify/.taste-skill/inspect/desktop-page-01.jpg",
+    "/Users/admin/Documents/musify/.taste-skill/inspect/desktop-page-02.jpg"
+   ],
+   "film": []
+  },
+  {
+   "viewport": "tablet",
+   "width": 768,
+   "fold": "/Users/admin/Documents/musify/.taste-skill/inspect/tablet-fold.jpg",
+   "pages": [
+    "/Users/admin/Documents/musify/.taste-skill/inspect/tablet-page-01.jpg",
+    "/Users/admin/Documents/musify/.taste-skill/inspect/tablet-page-02.jpg"
+   ],
+   "film": []
+  },
+  {
+   "viewport": "mobile",
+   "width": 390,
+   "fold": "/Users/admin/Documents/musify/.taste-skill/inspect/mobile-fold.jpg",
+   "pages": [
+    "/Users/admin/Documents/musify/.taste-skill/inspect/mobile-page-01.jpg"
+   ],
+   "film": []
+  }
+ ]
+}
